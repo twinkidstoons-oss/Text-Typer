@@ -1,0 +1,6 @@
+{
+  "name": "Typing Master",
+  "description": "Mobile-first touch typing tutor with structured 5-chapter lessons, strict character-whitelist progression, timed typing tests, 6 arcade games, detailed local statistics, and offline persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
